@@ -36,6 +36,11 @@ namespace EmployeeApplication
                 dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
                 dataGridView1.DataSource = bindingSourceEmployee;
 
+                textBox1.Clear();
+                textBox2.Clear();
+                textBox3.Clear();
+                textBox4.Clear();
+
             }
         }
 
