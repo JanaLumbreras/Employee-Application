@@ -1,0 +1,10 @@
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\bin\Debug\EmployeeApplication.exe.config
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\bin\Debug\EmployeeApplication.exe
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\bin\Debug\EmployeeApplication.pdb
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeApplication.csproj.AssemblyReference.cache
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeApplication.Form1.resources
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeApplication.Properties.Resources.resources
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeApplication.csproj.GenerateResource.cache
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeApplication.csproj.CoreCompileInputs.cache
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeApplication.exe
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeApplication.pdb
