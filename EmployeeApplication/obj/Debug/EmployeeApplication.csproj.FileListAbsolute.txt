@@ -1,10 +1,10 @@
-C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\bin\Debug\EmployeeApplication.exe.config
-C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\bin\Debug\EmployeeApplication.exe
-C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\bin\Debug\EmployeeApplication.pdb
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\bin\Debug\EmployeeNamespace.exe.config
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\bin\Debug\EmployeeNamespace.exe
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\bin\Debug\EmployeeNamespace.pdb
 C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeApplication.csproj.AssemblyReference.cache
-C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeApplication.Properties.Resources.resources
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeApplication.frmEmployeeDatabase.resources
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeNamespace.Properties.Resources.resources
 C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeApplication.csproj.GenerateResource.cache
 C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeApplication.csproj.CoreCompileInputs.cache
-C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeApplication.exe
-C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeApplication.pdb
-C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeApplication.frmEmployeeDatabase.resources
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeNamespace.exe
+C:\Users\Jana Lei Lumbreras\source\repos\EmployeeApplication\EmployeeApplication\obj\Debug\EmployeeNamespace.pdb

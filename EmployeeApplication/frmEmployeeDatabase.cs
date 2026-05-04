@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Employee_Namespace = EmployeeNamespace.Employee;
 
 namespace EmployeeApplication
 {
@@ -32,14 +33,11 @@ namespace EmployeeApplication
                 lastName = textBox3.Text;
                 position = textBox4.Text;
 
-                bindingSourceEmployee.Add(new Employee(employeeID, firstName, lastName, position));
+                bindingSourceEmployee.Add(new Employee_Namespace(employeeID, firstName, lastName, position));
                 dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
                 dataGridView1.DataSource = bindingSourceEmployee;
 
-                textBox1.Clear();
-                textBox2.Clear();
-                textBox3.Clear();
-                textBox4.Clear();
+                
 
             }
         }
